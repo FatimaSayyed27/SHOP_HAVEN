@@ -1,0 +1,135 @@
+/* Container */
+.dior-page {
+  padding: 60px 10%;
+  background-color: #ffffff;
+  font-family: 'Playfair Display', serif; /* A classic luxury font */
+}
+
+/* Header Section */
+.dior-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.collection-label {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 12px;
+  color: #888;
+}
+
+.dior-logo-text {
+  font-size: 80px; /* Large and visible */
+  font-weight: 300;
+  letter-spacing: 25px; /* Luxury spacing */
+  margin: 20px 0;
+  color: #000;
+}
+
+.dior-divider {
+  width: 50px;
+  height: 2px;
+  background-color: #000;
+  margin: 0 auto 20px;
+}
+
+.dior-description {
+  font-style: italic;
+  font-size: 18px;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Grid Layout */
+.dior-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 50px;
+}
+
+/* Product Cards */
+.dior-item-card {
+  text-align: left;
+  transition: 0.4s ease;
+}
+
+.dior-img-container {
+  position: relative;
+  background-color: #f9f9f9;
+  overflow: hidden;
+  height: 400px;
+}
+
+.dior-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #000;
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 10px;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+/* Hover Effects */
+.dior-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.05); /* Very subtle tint */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.dior-item-card:hover .dior-overlay {
+  opacity: 1;
+}
+
+.dior-item-card:hover img {
+  transform: scale(1.08);
+}
+
+.add-to-cart {
+  background: white;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  text-transform: uppercase;
+  font-size: 12px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.add-to-cart:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Info Section */
+.dior-item-info h3 {
+  font-size: 16px;
+  margin: 20px 0 5px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dior-price {
+  font-size: 15px;
+  color: #333;
+  font-weight: 600;
+}

@@ -1,0 +1,140 @@
+/* --- PRODUCT GRID SECTION --- */
+.product-grid-section {
+    padding: 80px 5%;
+    background-color: #ffffff;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.grid-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+/* --- THE CARD --- */
+.product-card {
+    position: relative;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.card-image-container {
+    position: relative;
+    background-color: #f9f9f9; /* Subtle gray background for consistency */
+    aspect-ratio: 3/4; /* Taller cards look more fashion-forward */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.product-image {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+    mix-blend-mode: multiply; /* Blends product shadows with card background */
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.08); /* Sophisticated zoom */
+}
+
+/* --- QUICK ACTIONS (The Luxury Way) --- */
+.quick-actions {
+    position: absolute;
+    bottom: -50px; /* Hide initially */
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);
+    transition: bottom 0.4s ease;
+}
+
+.product-card:hover .quick-actions {
+    bottom: 0;
+}
+
+.action-btn {
+    background: #ffffff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+    color: #1a1a1a;
+}
+
+.action-btn:hover {
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+/* --- INFO SECTION --- */
+.card-info {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.card-brand {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.card-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.card-price {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #d4af37; /* Gold accent */
+}
+
+/* --- FOOTER --- */
+.grid-footer {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.view-all-btn {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #1a1a1a;
+    transition: all 0.3s;
+}
+
+.view-all-btn:hover {
+    color: #d4af37;
+    border-bottom-color: #d4af37;
+}

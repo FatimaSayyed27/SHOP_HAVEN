@@ -1,0 +1,125 @@
+/* --- FOOTER CONTAINER --- */
+.footer-container {
+    background-color: #1a1a1a; /* Dark background */
+    color: #f0f0f0;
+    padding-top: 60px;
+    border-top: 5px solid #ffc107; /* Strong accent line */
+    font-family: sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 50px 40px;
+    flex-wrap: wrap; /* Allows columns to stack on small screens */
+    gap: 30px;
+}
+
+/* --- COLUMN STYLING --- */
+.footer-column {
+    flex: 1; /* Distribute space evenly */
+    min-width: 200px; /* Minimum width before wrapping */
+}
+
+.footer-column h3, .footer-column h4 {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer-column h3 {
+    color: #ffc107; /* Highlight the brand name */
+    font-size: 1.5rem;
+}
+
+.footer-column p {
+    font-size: 0.95rem;
+    color: #a0a0a0;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* --- LIST STYLING (Links) --- */
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #c0c0c0;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.footer-column ul li a:hover {
+    color: #ffc107; /* Yellow hover accent */
+}
+
+/* --- SOCIAL ICONS --- */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #f0f0f0;
+    font-size: 1.3rem;
+    transition: color 0.2s;
+}
+
+.social-icons a:hover {
+    color: #ffc107;
+}
+
+/* --- NEWSLETTER FORM --- */
+.newsletter-form {
+    display: flex;
+    margin-top: 10px;
+}
+
+.newsletter-form input {
+    padding: 10px;
+    border: 1px solid #4a4a4a;
+    background-color: #282828;
+    color: #f0f0f0;
+    border-radius: 4px 0 0 4px;
+    width: 70%;
+}
+
+.subscribe-btn {
+    background-color: #ffc107;
+    color: #1a1a1a;
+    padding: 10px 15px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    transition: background-color 0.2s;
+}
+
+.subscribe-btn:hover {
+    background-color: #f7b000;
+}
+
+/* --- COPYRIGHT BAR --- */
+.footer-bottom-bar {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #333333;
+    margin-top: 20px;
+}
+
+.footer-bottom-bar p {
+    font-size: 0.85rem;
+    color: #777777;
+}

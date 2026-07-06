@@ -1,0 +1,118 @@
+.luxury-navbar {
+    height: 70px;
+    width: 100%;
+    position: fixed; /* Keeps it at the top */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.9); /* Slight transparency */
+    backdrop-filter: blur(10px); /* Premium blur effect */
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-container {
+    width: 95%;
+    max-width: 1600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+/* Center Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37; /* Gold hover color */
+}
+
+/* Right Utilities */
+.nav-utilities {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Search Bar */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #f6f6f6;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 0.85rem;
+    width: 150px;
+    transition: width 0.4s;
+}
+
+.search-input:focus {
+    width: 220px;
+}
+
+/* Login and Bag */
+.login-link {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid #1a1a1a;
+    padding: 6px 15px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.login-link:hover {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.bag-container {
+    text-decoration: none;
+    position: relative;
+    font-size: 1.2rem;
+}
+
+.bag-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: #1a1a1a;
+    color: white;
+    font-size: 0.7rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

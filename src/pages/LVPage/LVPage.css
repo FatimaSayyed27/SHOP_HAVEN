@@ -1,0 +1,133 @@
+.lv-container {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  padding-bottom: 100px;
+}
+
+/* Hero Banner */
+.lv-hero-banner {
+  height: 45vh;
+  background-color: #f4f1ee; /* Soft beige typical of luxury packaging */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-bottom: 1px solid #e0dcd9;
+}
+
+.lv-since {
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  font-size: 11px;
+  color: #8c7e73;
+  margin-bottom: 10px;
+}
+
+.lv-title {
+  font-size: 64px;
+  font-weight: 300;
+  letter-spacing: 20px;
+  margin: 15px 0;
+  font-family: 'Futura', 'Helvetica', sans-serif; /* LV uses a version of Futura */
+}
+
+.lv-accent-line {
+  width: 60px;
+  height: 1px;
+  background: #1a1a1a;
+  margin: 20px auto;
+}
+
+/* Section Header */
+.lv-section-header {
+  padding: 60px 0 40px;
+  text-align: center;
+}
+
+.lv-section-header h2 {
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Grid Layout */
+.lv-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0 5%;
+}
+
+.lv-card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.lv-image-box {
+  position: relative;
+  background-color: #f6f6f6;
+  overflow: hidden;
+  aspect-ratio: 1/1; /* Makes all images perfectly square */
+}
+
+.lv-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.15, 0, 0.05, 1);
+}
+
+.lv-hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.lv-hover-overlay span {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  border-bottom: 1px solid #000;
+  padding-bottom: 4px;
+}
+
+.lv-card:hover .lv-hover-overlay {
+  opacity: 1;
+}
+
+.lv-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Text Details */
+.lv-details {
+  padding: 20px 0;
+  text-align: left;
+}
+
+.lv-type {
+  font-size: 10px;
+  color: #767676;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lv-item-name {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 5px 0;
+}
+
+.lv-item-price {
+  font-weight: 700;
+  font-size: 15px;
+}

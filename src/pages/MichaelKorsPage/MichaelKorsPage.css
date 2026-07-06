@@ -1,0 +1,178 @@
+/* This ensures the entire browser window background is white */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff !important; 
+    width: 100%;
+    overflow-x: hidden;
+}
+
+#root {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+
+
+/* --- PAGE CONTAINER & GLOBAL STYLES --- */
+.mk-page-container {
+    width: 100%; /* Ensure it spans the full width */
+    background-color: #ffffff;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- 1. HEADER & BANNER (Simulating the top brand banner) --- */
+.mk-header-banner {
+    text-align: center;
+    padding: 30px 0 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.mk-track-order {
+    font-size: 0.8rem;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.mk-brand-title {
+    font-size: 2.2rem;
+    font-weight: 500;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.mk-nav-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0 15px;
+    padding-bottom: 5px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.2s;
+}
+
+.mk-nav-links a:hover {
+    border-bottom: 2px solid #1a1a1a;
+}
+
+/* --- 2. MAIN CONTENT LAYOUT --- */
+.mk-main-content {
+    display: flex;
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 0 50px;
+    gap: 40px;
+}
+
+/* --- 2a. FILTER SIDEBAR --- */
+.filter-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.filter-sidebar h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+.filter-group {
+    padding: 15px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.filter-group h4 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* --- 2b. PRODUCT LISTING --- */
+.mk-product-listing {
+    flex-grow: 1;
+}
+
+.mk-breadcrumbs {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.listing-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.listing-controls h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.sort-by {
+    font-size: 0.9rem;
+    color: #1a1a1a;
+}
+
+.sort-by span {
+    margin-right: 15px;
+}
+
+.product-count {
+    color: #777;
+}
+
+/* --- PRODUCT GRID (Simple 4-column layout) --- */
+.mk-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Four columns */
+    gap: 20px;
+}
+
+.mk-product-placeholder {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.mk-image-box {
+    position: relative;
+    background-color: #f8f8f8; /* Light gray background for image area */
+    height: 350px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.in-demand {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #1a1a1a;
+    padding: 5px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #1a1a1a;
+}
+
+.mk-product-name {
+    font-size: 0.95rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.mk-product-price {
+    font-size: 1rem;
+    font-weight: 600;
+}

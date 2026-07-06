@@ -1,0 +1,90 @@
+.product-card {
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    background: #fff;
+    cursor: pointer;
+}
+
+.card-image-container {
+    position: relative;
+    background-color: #f7f7f7; /* Luxury light gray background */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.product-image {
+    width: 85%;
+    transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.1); /* Smooth zoom effect */
+}
+
+/* Luxury Badge */
+.badge-luxury {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 10px;
+    padding: 4px 10px;
+    letter-spacing: 1px;
+    z-index: 2;
+}
+
+/* Hover Quick Actions */
+.quick-actions {
+    position: absolute;
+    bottom: -60px; /* Hidden initially */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    transition: bottom 0.4s ease;
+    background: linear-gradient(transparent, rgba(0,0,0,0.05));
+}
+
+.product-card:hover .quick-actions {
+    bottom: 0;
+}
+
+.action-btn {
+    background: #fff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+/* Text Styling */
+.card-brand {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888;
+}
+
+.card-name {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 5px 0;
+}
+
+.card-price {
+    font-weight: 600;
+    color: #1a1a1a;
+}
