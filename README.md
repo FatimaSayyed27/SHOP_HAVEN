@@ -49,19 +49,6 @@ SHOP_HAVEN/
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots of your project here.
-
-Example:
-
-- Home Page
-- Product Page
-- Cart Page
-- Login Page
-
----
-
 ## ⚙️ Installation
 
 Clone the repository:
